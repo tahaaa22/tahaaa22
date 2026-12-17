@@ -1,79 +1,34 @@
-# Ahmed Mohamed Taha
+# Ahmed Wis
 
-Software & Machine Learning Engineer  
-**My Bachelor**: Biomedical Software Engineering Student at Cairo University
+**M.Sc. Medical Engineering @ FAU Erlangen-Nürnberg | Software & Cloud Engineer | Biomedical AI Researcher**  
+Erlangen, Germany
 
-I design scalable backend systems and build AI-driven healthcare applications.  
-My focus is distributed systems, production-ready architectures, and applied machine learning.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/tahaaa22)
+[![Email](https://img.shields.io/badge/Email-0F766E?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmed.taha.eng03@gmail.com)
 
----
+I am a Medical Engineering M.Sc. student at FAU Erlangen-Nürnberg with a B.Sc. in Biomedical Software Engineering from Cairo University (A+ graduation project). My work sits at the intersection of longitudinal biomedical machine learning, medical device software, and cloud-native backend systems. I am currently open to Research Assistant (HiWi) and Working Student (Werkstudent) opportunities in Germany.
 
-## What I Work On
+## Selected Publications (2026)
 
-- Scalable backend systems (.NET, Node.js, FastAPI)
-- Distributed ML infrastructure (Apache Spark, MLflow)
-- Healthcare AI & biomedical signal processing
-- DevOps & system observability
+1. **Wesal, A.** et al. (2026). *Modalities and algorithms for generalized motor seizure detection and prediction: A scoping review.* **Expert Review of Medical Devices**, 409-424. [DOI: 10.1080/17434440.2026.2632757](https://doi.org/10.1080/17434440.2026.2632757)
+2. **Wesal, A. M. T.** et al. (2026). *Trajectory-Statistics Guided Supervised Contrastive Learning for Longitudinal IBD Detection.* **IEEE EMBS BHI 2026** (Accepted).
+3. **Wesal, A. M. T.** et al. (2026). *MicroEnsemble: A Patient-Anchor and Label-Anchor Contrastive Ensemble for Longitudinal Microbiome Classification.* **CIBB 2026** (Accepted, Oral Presentation).
+4. Elboghdady, G., Awad, Y., **Wesal, A. M. T.** et al. (2026). *Unlocking Hidden Patterns: Transfer Learning Boosts Insulin Prediction Leveraging Unlabelled Gut Microbiome Data.* **IEEE EMBC 2026** (Accepted).
 
----
+## Featured Projects
 
-## Selected Projects
+| Repository | Focus | Stack |
+| :--- | :--- | :--- |
+| [TrajStats](https://github.com/tahaaa22/TrajStats) | Supervised contrastive learning for longitudinal IBD microbiome classification (IEEE BHI 2026) | Python, PyTorch, Scikit-learn |
+| [x-ray-device-simulation](https://github.com/tahaaa22/x-ray-device-simulation) | Interactive radiographic training simulator aligned with IEC 60601-2-54 standards | TypeScript, React, Tailwind CSS |
+| [IRT-Calibration-ML-FLIR-ICI](https://github.com/tahaaa22/IRT-Calibration-ML-FLIR-ICI) | ML calibration pipeline benchmarking FLIR and ICI thermographs against clinical thermometers | Python, Scikit-learn, Jupyter |
+| [patient-management-system](https://github.com/tahaaa22/patient-management-system) | Full-stack role-based Patient Data Management System for clinical workflows | TypeScript, React, Node.js, SQL |
+| [CLI-calculator](https://github.com/tahaaa22/CLI-calculator) | Hybrid C backend and Python C-API CLI with Ninja, Sphinx docs, pre-commit, and CI/CD | C, Python C-API, GitHub Actions |
+| [TumorScope](https://github.com/tahaaa22/TumorScope) | Medical image tumor segmentation with DICOM compression and decompression tools | Python, OpenCV, DICOM |
 
-### Distributed ML Infrastructure
-Designed and deployed a containerized Apache Spark cluster (1 master, 3 workers) with MLflow for experiment tracking.  
-Integrated YOLO models and optimized inference using OpenVINO.
+## Core Engineering Stack
 
-### Production Full-Stack Platform (10K+ Users)
-Led development of a full-stack system deployed on Azure VM using Docker, CI/CD pipelines, and monitoring stack (Prometheus + Grafana).
-
-### Biomedical Signal Classification
-Built an ML pipeline for signal preprocessing and classification, exposing the model through a REST API.
-
----
-
-Open to software and machine learning internship opportunities.
-## Connect with Me:
-
-[![LinkedIn](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=linkedin)](https://www.linkedin.com/in/ahmed-taha-953459250)
-[![Email](https://img.shields.io/badge/Email-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:ahmed.wesal03@eng-st.cu.edu.eg)
-
----
-
-## Languages:
-
-![JavaScript](https://img.shields.io/badge/JavaScript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=yellow)
-![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=c-sharp&logoColor=white)
-![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat-square&logo=c%2B%2B&logoColor=white)
-![Blender](https://img.shields.io/badge/Blender-F5792A?style=flat-square&logo=blender&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-
----
-
-## Tools / Frameworks / Others:
-![Django](https://img.shields.io/badge/Django-black?style=flat-square&logo=django&logoColor=white)
-![Flask](https://img.shields.io/badge/Flask-blue?style=flat-square&logo=flask&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-green?style=flat-square&logo=mongodb&logoColor=blue)
-![Redis](https://img.shields.io/badge/Redis-red?style=flat-square&logo=redis&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![.NET](https://img.shields.io/badge/.NET-512BD4?style=flat-square&logo=.net&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Unity](https://img.shields.io/badge/Unity-000000?style=flat-square&logo=unity&logoColor=white)
-![Qt](https://img.shields.io/badge/Qt-41CD52?style=flat-square&logo=qt&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GCC](https://img.shields.io/badge/GCC-00599C?style=flat-square&logo=gnu&logoColor=white)
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black)
-![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=flat-square&logo=mathworks&logoColor=white)
-![Photoshop](https://img.shields.io/badge/Adobe%20Photoshop-31A8FF?style=flat-square&logo=adobe-photoshop&logoColor=white)
-![Unix](https://img.shields.io/badge/Unix-004088?style=flat-square&logo=unix&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=flat-square&logo=vim&logoColor=white)
-
----
-![Profile Views](https://komarev.com/ghpvc/?username=tahaaa22&style=for-the-badge)
-
-
+- **Languages:** Python, C++, C, C#, TypeScript, JavaScript, SQL, Bash
+- **ML & Biomedical Data:** PyTorch, Scikit-learn, Contrastive Learning (TS2Vec, SupCon), OpenCV, SciPy, YOLO, OpenVINO, MLflow, Apache Spark
+- **Backend & Web:** FastAPI, .NET Core, Node.js, Express, React, PostgreSQL, Redis, MongoDB
+- **Cloud, DevOps & Systems:** AWS (Lambda, API Gateway, CodePipeline), Azure DevOps, Terraform, Docker, Jenkins, Nginx, Prometheus, Grafana, Linux, Valgrind
