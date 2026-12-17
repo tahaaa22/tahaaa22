@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="240" viewBox="0 0 1200 240" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="240" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0B1324"/>
+      <stop offset="55%" stop-color="#0F2D3A"/>
+      <stop offset="100%" stop-color="#0F766E"/>
+    </linearGradient>
+    <linearGradient id="pulseGrad" x1="650" y1="120" x2="1190" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#14B8A6" stop-opacity="0"/>
+      <stop offset="35%" stop-color="#2DD4BF" stop-opacity="0.7"/>
+      <stop offset="75%" stop-color="#5EEAD4" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#99F6E4" stop-opacity="0.25"/>
+    </linearGradient>
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.1" fill="#94A3B8" fill-opacity="0.14"/>
+    </pattern>
+  </defs>
+
+  <rect width="1200" height="240" rx="16" fill="url(#bgGrad)"/>
+  <rect width="1200" height="240" rx="16" fill="url(#dotGrid)"/>
+
+  <circle cx="1090" cy="48" r="130" fill="#14B8A6" fill-opacity="0.08"/>
+  <circle cx="1150" cy="200" r="95" fill="#2DD4BF" fill-opacity="0.06"/>
+
+  <!-- Biomedical Signal / ECG Waveform Accent -->
+  <path d="M 690 156 L 785 156 L 802 146 L 818 164 L 838 156 L 855 156 L 868 88 L 884 198 L 902 126 L 916 156 L 948 156 L 965 138 L 984 156 L 1030 156 L 1044 108 L 1058 182 L 1074 156 L 1188 156"
+        stroke="url(#pulseGrad)" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"/>
+  <circle cx="868" cy="88" r="4" fill="#5EEAD4"/>
+  <circle cx="1044" cy="108" r="3.5" fill="#5EEAD4"/>
+
+  <!-- Left Content -->
+  <rect x="48" y="42" width="4" height="156" rx="2" fill="#2DD4BF"/>
+
+  <text x="72" y="92" fill="#F8FAFC" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="44" font-weight="700" letter-spacing="-0.5">
+    Ahmed Wis
+  </text>
+
+  <text x="72" y="130" fill="#CBD5E1" font-family="Segoe UI, Inter, -apple-system, BlinkMacSystemFont, Helvetica, Arial, sans-serif" font-size="19" font-weight="500">
+    M.Sc. Medical Engineering @ FAU Erlangen-Nürnberg  |  Cloud &amp; AI Engineer  |  Biomedical Researcher
+  </text>
+
+  <!-- Pill Badges -->
+  <g transform="translate(72, 154)">
+    <rect width="176" height="32" rx="16" fill="#0F172A" fill-opacity="0.65" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="88" y="21" text-anchor="middle" fill="#99F6E4" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      Erlangen, Germany
+    </text>
+
+    <rect x="188" width="198" height="32" rx="16" fill="#0F172A" fill-opacity="0.65" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="287" y="21" text-anchor="middle" fill="#99F6E4" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      4 Accepted 2026 Papers
+    </text>
+
+    <rect x="398" width="184" height="32" rx="16" fill="#0F172A" fill-opacity="0.65" stroke="#2DD4BF" stroke-opacity="0.45" stroke-width="1"/>
+    <text x="490" y="21" text-anchor="middle" fill="#99F6E4" font-family="Segoe UI, Inter, Helvetica, Arial, sans-serif" font-size="13" font-weight="600">
+      AWS &amp; Azure Cloud
+    </text>
+  </g>
+</svg>
